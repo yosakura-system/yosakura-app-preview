@@ -472,6 +472,10 @@
     { id:'zaiko', group:'genba', icon:'box', roles:['staff','manager','owner','hq'],
       name:{ ja:'在庫（数と発注）', en:'Stock (counts & orders)', vi:'Tồn kho (đếm & đặt hàng)' },
       desc:{ ja:'締めに在庫数を入力→基準を下回った品目が発注リストに出る', en:'Enter counts at close; low items go to the order list', vi:'Nhập tồn kho lúc chốt ca; hàng thấp vào danh sách đặt' } },
+    /* 冷蔵・冷凍庫の温度（2026-12-09 構築MTG）＝紙の温度管理表の代わり。機器は店が登録・毎朝入れる・月ごとにCSVで出せる */
+    { id:'ondo', group:'genba', icon:'box', tabHide:true, roles:['staff','manager','owner','hq'],
+      name:{ ja:'冷蔵・冷凍庫の温度', en:'Fridge & freezer temperature', vi:'Nhiệt độ tủ lạnh & tủ đông' },
+      desc:{ ja:'毎朝、庫内の温度を入れる。月ごとの記録をCSVで出せる', en:'Enter temperatures every morning; export the monthly log as CSV', vi:'Nhập nhiệt độ mỗi sáng; xuất nhật ký tháng dạng CSV' } },
     /* 中間報告＝長堀橋トライアル（2026-09-01）。タブには出さず「今日出すもの」の行から開く
        （hide だと画面ごと開けなくなるので tabHide。対象店舗の判定は提出物マスタ側の stores で行う） */
     { id:'chukan', group:'genba', icon:'report', tabHide:true, roles:['staff','manager','owner','hq'],
@@ -1382,7 +1386,7 @@
     "st_un_naga": 'data:image/webp;base64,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'
   };
   /* </embed-photos> */
-  const APP_BUILD = 'yosakura-hq-v559';
+  const APP_BUILD = 'yosakura-hq-v560';
   let LATEST_BUILD = '';
   const BUILD_TAG = APP_BUILD;
   const $app = document.getElementById('app');
@@ -2199,7 +2203,7 @@
     if (!m) return '';
     const own = { ck_open_photo:'kyou_check_open', ck_close_photo:'kyou_check_close', ichishoku:'kyou_first_dish', utsuwa:'kyou_utsuwa' }[m.id]; if (own) return own;
     if (m.ckMode) return ({ open:'kyou_check_open', idle:'kyou_check_idle', sakura:'kyou_check_sakura', close:'kyou_check_close', hygiene:'kyou_hygiene' })[m.ckMode] || 'kyou_check_open';
-    const byApp = { openphoto:'kyou_open_photo', firstphoto:'kyou_first_dish', soukatsu:'kyou_nippou', chukan:'kyou_nippou', zaiko:'kyou_stock', kizuki:'kyou_kizuki_team', kinshu:'num_register', pl:'kyou_tanaoroshi', storevideo:'miru_howto', handover:'kyou_handover', surveyqr:'kyou_survey_smile', tanaoroshi:'kyou_tanaoroshi' };
+    const byApp = { openphoto:'kyou_open_photo', firstphoto:'kyou_first_dish', soukatsu:'kyou_nippou', chukan:'kyou_nippou', zaiko:'kyou_stock', ondo:'kyou_hygiene', kizuki:'kyou_kizuki_team', kinshu:'num_register', pl:'kyou_tanaoroshi', storevideo:'miru_howto', handover:'kyou_handover', surveyqr:'kyou_survey_smile', tanaoroshi:'kyou_tanaoroshi' };
     if (m.linkApp && byApp[m.linkApp]) return byApp[m.linkApp];
     if (m.id && byApp[m.id]) return byApp[m.id];
     const byId = { hygiene_d:'kyou_hygiene', hygiene_m:'kyou_hygiene', tip_photo:'kyou_first_dish', genkin_photo:'num_register', nikkei_idle:'kyou_nippou', nikkei_close:'kyou_nippou', utsuwa:'kyou_utsuwa', pop:'kyou_check_idle', pop_week:'kyou_check_idle', staffroom:'kyou_hygiene', compliance:'miru_manual' };
@@ -2283,7 +2287,7 @@
   }
   /* 1行＝写真・名前・いまの状態・開く。開く先と印（data-tsub / data-tsubmode / data-tsubphoto / data-tdid / data-openurl）は subItemRow と同じ＝反応は変えない */
   /* ★2026-10-20 案Bの見本と同じ呼び名（ホームの行だけ。提出物の正式名と本部の画面はそのまま） */
-  const PB_NAMES_ = { ck_open:'OPENチェック', ck_idle:'お手すきチェック', ck_sakura:'桜（トイレ）', ck_close:'CLOSEチェック', zaiko:'在庫の数', kizuki:'気づき', ck_open_photo:'OPENチェック（写真）', ck_close_photo:'CLOSEチェック（写真）', ichishoku:'一食目写真' };
+  const PB_NAMES_ = { ck_open:'OPENチェック', ck_idle:'お手すきチェック', ck_sakura:'桜（トイレ）', ck_close:'CLOSEチェック', zaiko:'在庫の数', ondo:'冷蔵・冷凍庫の温度', kizuki:'気づき', ck_open_photo:'OPENチェック（写真）', ck_close_photo:'CLOSEチェック（写真）', ichishoku:'一食目写真' };
   const pbFlowRow_ = (it, lockTx) => {
     lockTx = (typeof lockTx === 'string') ? lockTx : '';   // ★.map(pbFlowRow_) は2つ目に添字を渡す＝文字列のときだけ「押せない行」（2部制の夜の部・境まで）
     const m = it.m;
@@ -4801,6 +4805,116 @@
       ${NOTE({ ja:'◆ 締めに在庫数を入れると、基準を下回った品目が発注リストに出ます（在庫チェック表の写真の代わり）', en:'◆ Enter counts at close; items below minimum go to the order list (replaces the stock sheet photo)', vi:'◆ Nhập tồn lúc chốt ca; hàng dưới định mức vào danh sách đặt (thay ảnh bảng kiểm kho)' })}
       <div class="card">
         <h3>${L({ ja:'在庫', en:'Stock', vi:'Tồn kho' })} — ${esc(storeShort(store))}</h3>
+        ${storeSel}${tabBar}${body}
+      </div>`;
+  };
+  /* ---------- 冷蔵・冷凍庫の温度（2026-12-09 構築MTG）----------
+     もとの様式＝本部の「HACCPの考え方を取り入れた衛生管理資料」③冷蔵・冷凍庫(温度管理)
+       （日付・計測時間・担当者・機器ごとの温度／基準値 冷蔵庫10℃以下・冷凍庫−15℃以下／基準より高いときは再測定）
+     ・機器の登録（ondomaster）＝店舗ごと最新が正。店が自分で登録する（冷蔵庫1・冷凍庫2 など）
+     ・温度（ondo）＝1日に何回でも送れる。その日の最初の提出の時刻・担当者を「計測時間・担当者」とする。
+       同じ機器を同じ日にもう一度入れたら「再計測」（前の値も残る）。表とCSVには最後の値を出す
+     ・月ごとの表とCSV＝保健所へ出すとき用。新しい管理表は作らない（端末にある提出を読むだけ） */
+  const OD_LS_TAB = 'yosakura_od_tab';
+  const OD_STD = { r: 10, f: -15 };   // 基準値（もとの様式のとおり）＝これより高いと再計測
+  let _odYm = '';
+  let _odForm = null;   // 入力欄を出したときの 店・営業日・機器の並び（送るときにこれと照らす＝出したあとに登録や日付が変わっても、別の機器・別の日に付けない）
+  const odKindName_ = (k) => k === 'f' ? L({ ja:'冷凍庫', en:'Freezer', vi:'Tủ đông' }) : L({ ja:'冷蔵庫', en:'Fridge', vi:'Tủ lạnh' });
+  const odOver_ = (k, x) => Number(x) > OD_STD[k === 'f' ? 'f' : 'r'];
+  const odFmt_ = (x) => (x < 0 ? '−' : '') + String(Math.abs(x));
+  function odMaster(store) {
+    const rows = getZk('ondomaster').filter(r => r.store === store).sort((a, b) => b.t - a.t);
+    const p = rows.length ? parseNote(rows[0].note) : null;
+    return (p && Array.isArray(p.items)) ? p.items.filter(it => it && it.n).map(it => ({ n: String(it.n), k: it.k === 'f' ? 'f' : 'r' })) : [];
+  }
+  /* src＝その店の ondo の行（月の表では1回だけ読んで渡す）。kd＝計ったときの種類（あとで登録を変えても、その日の判定は変わらない） */
+  function odDay_(store, dk, src) {
+    const rows = (src || getZk('ondo').filter(r => r.store === store)).filter(r => dateKeyOfItem(r.item) === dk).sort((a, b) => a.t - b.t);
+    const v = Object.create(null), hist = Object.create(null), kd = Object.create(null); let by = '', tm = '', t = 0;
+    rows.forEach(r => { const p = parseNote(r.note) || {}; const pv = p.v || {}; const pk = p.k || {};
+      Object.keys(pv).forEach(n => { const x = Number(pv[n]); if (pv[n] == null || pv[n] === '' || !isFinite(x)) return; (hist[n] = hist[n] || []).push({ x, tm: String(p.tm || '') }); v[n] = x; if (pk[n]) kd[n] = pk[n] === 'f' ? 'f' : 'r'; });
+      if (!t) { by = String(p.by || ''); tm = String(p.tm || ''); } t = r.t; });
+    return { v, hist, kd, by, tm, t, n: rows.length };
+  }
+  const odYms_ = (store) => { const s = {}; s[dateKeyFor(store, Date.now()).slice(0, 7)] = true; getZk('ondo').forEach(r => { if (r.store === store) { const d = dateKeyOfItem(r.item); if (d) s[d.slice(0, 7)] = true; } }); return Object.keys(s).sort().reverse(); };
+  /* その月に出てくる機器＝いまの登録＋その月の記録にだけ残っている名前（名前を変えた・外した機器の記録も落とさない） */
+  function odMonth_(store, ym) {
+    const m = odMaster(store).slice(); const have = Object.create(null); m.forEach(it => { have[it.n] = true; });
+    const src = getZk('ondo').filter(r => r.store === store);
+    const last = new Date(Number(ym.slice(0, 4)), Number(ym.slice(5, 7)), 0).getDate(); const days = [];
+    for (let d = 1; d <= last; d++) { const dk = `${ym}-${String(d).padStart(2, '0')}`; const x = odDay_(store, dk, src); days.push({ dk, d, x });
+      Object.keys(x.v).forEach(n => { if (!have[n]) { have[n] = true; m.push({ n, k: x.kd[n] || (x.v[n] < 0 ? 'f' : 'r'), old: 1 }); } }); }
+    return { units: m, days };
+  }
+  function odMonthCsv(store, ym) {
+    const { units, days } = odMonth_(store, ym);
+    const q = (s) => '"' + String(s == null ? '' : s).replace(/"/g, '""') + '"';
+    const tx = (s) => { s = String(s == null ? '' : s); return /^[=+\-@\t\r]/.test(s) ? "'" + s : s; };   // 名前が = や + で始まっても、表計算ソフトで式として動かさない（Codex 12/9）
+    const lines = [
+      ['温度管理表', tx(store), `${Number(ym.slice(0, 4))}年${Number(ym.slice(5, 7))}月`].map(q).join(','),
+      ['基準値', `冷蔵庫 ${OD_STD.r}℃以下`, `冷凍庫 ${OD_STD.f}℃以下`, '基準より高いときは再計測'].map(q).join(','),
+      ['日付', '計測時間', '担当者'].concat(units.map(u => tx(`${u.n}（${u.k === 'f' ? '冷凍庫' : '冷蔵庫'}）℃`))).concat(['再計測']).map(q).join(',')
+    ];
+    days.forEach(({ dk, x }) => {
+      const re = units.filter(u => (x.hist[u.n] || []).length > 1).map(u => `${u.n} ${x.hist[u.n].map(h => `${h.x}℃${h.tm ? `(${h.tm})` : ''}`).join('→')}`).join(' / ');
+      lines.push([dk, tx(x.tm), tx(x.by)].concat(units.map(u => x.v[u.n] != null ? x.v[u.n] : '')).concat([tx(re)]).map(q).join(','));
+    });
+    return String.fromCharCode(0xFEFF) + lines.join('\r\n') + '\r\n';
+  }
+  APP_VIEWS.ondo = () => {
+    if (isPb() && getRole() !== 'hq') _pbHead = { t: L({ ja:'冷蔵・冷凍庫の温度', en:'Fridge & freezer temperature', vi:'Nhiệt độ tủ lạnh & tủ đông' }), d: L({ ja:'仕事を始めてすぐ、扉を開ける前に計ります。', en:'Right after starting kitchen work, read each temperature before opening the door.', vi:'Ngay khi bắt đầu việc bếp, đo trước khi mở cửa tủ.' }) };
+    const vis = visibleStores(); const store = zkStore();
+    let tab = ''; try { tab = localStorage.getItem(OD_LS_TAB) || ''; } catch (e) {}
+    if (!['in', 'rec', 'items'].includes(tab)) tab = 'in';
+    const m = odMaster(store); const today = dateKeyFor(store, Date.now()); const d0 = odDay_(store, today);
+    const tabs = [['in', { ja:'きょうの温度', en:'Today', vi:'Hôm nay' }], ['rec', { ja:'記録（月ごと）', en:'Monthly log', vi:'Nhật ký tháng' }], ['items', { ja:'機器の登録', en:'Units', vi:'Thiết bị' }]];
+    const tabBar = `<div class="seg" style="margin-bottom:10px">${tabs.map(([v, t]) => `<button type="button" class="${tab === v ? 'on' : ''}" data-odtab="${v}">${esc(L(t))}</button>`).join('')}</div>`;
+    const storeSel = vis.length > 1 ? `<label class="fld"><span>${L({ ja:'店舗', en:'Store', vi:'Cửa hàng' })}</span><select id="od_store">${vis.map(x => `<option${x === store ? ' selected' : ''}>${esc(x)}</option>`).join('')}</select></label>` : '';
+    const stdLine = L({ ja:`基準＝冷蔵庫 ${OD_STD.r}℃以下／冷凍庫 −${Math.abs(OD_STD.f)}℃以下`, en:`Standard: fridge ${OD_STD.r}°C or below / freezer ${OD_STD.f}°C or below`, vi:`Chuẩn: tủ lạnh ≤ ${OD_STD.r}°C / tủ đông ≤ ${OD_STD.f}°C` });
+    let body = '';
+    if (tab === 'in') {
+      if (!m.length) body = `<div class="muted">${L({ ja:'機器がまだ登録されていません。', en:'No units registered yet.', vi:'Chưa đăng ký thiết bị.' })} <button class="mini" data-odtab="items">${L({ ja:'機器を登録する', en:'Register units', vi:'Đăng ký' })}</button></div>`;
+      else {
+        const over = m.filter(it => d0.v[it.n] != null && odOver_(it.k, d0.v[it.n]));
+        const now = new Date(); const hm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+        _odForm = { store, dk: today, names: m.map(it => it.n), kinds: m.map(it => it.k) };
+        body = `
+        <div class="hint" style="display:block">${stdLine}${d0.n ? `<br>${L({ ja:'計り直したら、その機器の数字だけ変えて送ります。', en:'Today is recorded. To re-measure, change only that unit and send.', vi:'Hôm nay đã ghi. Đo lại thì chỉ sửa thiết bị đó rồi gửi.' })}` : ''}</div>
+        ${over.length ? `<div class="hint" style="display:block;background:#fbf1f2;border:1px solid #c0392b;border-radius:10px;padding:8px 10px;margin:0 0 8px;color:#8a1f1f"><b>${L({ ja:'基準より高い機器があります', en:'Above the standard', vi:'Cao hơn chuẩn' })}：${esc(over.map(it => it.n).join('・'))}</b><br>${L({ ja:'30分後にもう一度計って、入れ直してください。', en:'Measure again in 30 minutes and re-enter.', vi:'30 phút sau đo lại và nhập lại.' })}</div>` : ''}
+        ${m.map((it, i) => { const cur = d0.v[it.n]; const neg = cur != null ? cur < 0 : it.k === 'f'; const bad = cur != null && odOver_(it.k, cur);
+          return `<div class="zk-in${bad ? ' low' : ''}"><label for="od_q${i}"><b>${esc(it.n)}</b><small>${esc(odKindName_(it.k))}${(d0.hist[it.n] || []).length > 1 ? `・${L({ ja:'再計測', en:'re-measured', vi:'đo lại' })}` : ''}</small></label><select id="od_s${i}" aria-label="${L({ ja:'プラス・マイナス', en:'sign', vi:'dấu' })}" style="width:auto;flex:none;padding:10px 6px"><option value="1"${neg ? '' : ' selected'}>＋</option><option value="-1"${neg ? ' selected' : ''}>−</option></select><input type="text" inputmode="decimal" id="od_q${i}" value="${cur != null ? esc(String(Math.abs(cur))) : ''}" placeholder="${it.k === 'f' ? '18' : '5'}"><span class="muted">℃</span></div>`; }).join('')}
+        <label class="fld" style="margin-top:10px"><span>${L({ ja:'計った時刻', en:'Time measured', vi:'Giờ đo' })}</span><input type="time" id="od_tm" value="${hm}" style="padding:10px 12px;font-size:16px"></label>
+        <label class="fld"><span>${L({ ja:'担当者（お名前）', en:'Your name', vi:'Tên bạn' })}</span><input type="text" id="od_by" value="${esc(getUserName() || '')}" placeholder="${L({ ja:'例：山田', en:'e.g. Yamada', vi:'VD: Yamada' })}"></label>
+        <button class="btn-primary" id="submitOd">${L({ ja:'温度を記録する', en:'Save temperatures', vi:'Lưu nhiệt độ' })}</button>`;
+      }
+    } else if (tab === 'rec') {
+      const yms = odYms_(store); const ym = yms.includes(_odYm) ? _odYm : yms[0];
+      const { units, days } = odMonth_(store, ym);
+      const cnt = days.filter(x => x.x.n).length;
+      const th = 'padding:6px 8px;border:1px solid var(--line);font-size:12px;white-space:nowrap;background:#f6f3ec', td = 'padding:6px 8px;border:1px solid var(--line);font-size:13px;white-space:nowrap;text-align:right';
+      body = `
+        <label class="fld"><span>${L({ ja:'月', en:'Month', vi:'Tháng' })}</span><select id="od_ym">${yms.map(x => `<option value="${x}"${x === ym ? ' selected' : ''}>${Number(x.slice(0, 4))}年${Number(x.slice(5, 7))}月</option>`).join('')}</select></label>
+        <div class="hint" style="display:block">${stdLine}。${L({ ja:`記録のある日 ${cnt}日／${days.length}日`, en:`Days recorded: ${cnt}/${days.length}`, vi:`Số ngày đã ghi: ${cnt}/${days.length}` })}</div>
+        ${units.length ? `<div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 10px"><table style="border-collapse:collapse;background:#fff">
+          <tr><th style="${th}">${L({ ja:'日', en:'Day', vi:'Ngày' })}</th><th style="${th}">${L({ ja:'時刻', en:'Time', vi:'Giờ' })}</th><th style="${th}">${L({ ja:'担当者', en:'By', vi:'Người đo' })}</th>${units.map(u => `<th style="${th}">${esc(u.n)}<br><span style="font-weight:400;color:#8a8478">${esc(odKindName_(u.k))}</span></th>`).join('')}</tr>
+          ${days.map(({ d, x }) => `<tr><td style="${td}">${d}</td><td style="${td}">${esc(x.tm)}</td><td style="${td};text-align:left">${esc(x.by)}</td>${units.map(u => { const val = x.v[u.n]; if (val == null) return `<td style="${td};color:#b9b3a6">—</td>`; const bad = odOver_(x.kd[u.n] || u.k, val); const re = (x.hist[u.n] || []).length > 1;
+            return `<td style="${td}${bad ? ';color:#c0392b;font-weight:700;background:#fbf1f2' : ''}">${esc(odFmt_(val))}${re ? `<small style="color:#8a6d3b"> ${L({ ja:'再', en:'re', vi:'lại' })}</small>` : ''}</td>`; }).join('')}</tr>`).join('')}
+        </table></div>
+        <button class="btn-primary" id="odCsv">${L({ ja:'この月の記録をCSVで保存する', en:'Save this month as CSV', vi:'Lưu tháng này dạng CSV' })}</button>
+        <div class="hint">${L({ ja:'※ 保健所などへ出すときに使えます。赤＝基準より高い／再＝同じ日に計り直した（CSVには前の値も入ります）。', en:'For submission to the health office. Red = above standard; re = re-measured the same day (CSV keeps earlier values).', vi:'Dùng khi nộp cho cơ quan y tế. Đỏ = cao hơn chuẩn; lại = đo lại trong ngày.' })}</div>`
+          : `<div class="muted">${L({ ja:'機器がまだ登録されていません。', en:'No units registered yet.', vi:'Chưa đăng ký thiết bị.' })} <button class="mini" data-odtab="items">${L({ ja:'機器を登録する', en:'Register units', vi:'Đăng ký' })}</button></div>`}`;
+    } else {
+      const rows = m.map(it => ({ n: it.n, k: it.k })); const want = Math.max(6, rows.length + 3); while (rows.length < want) rows.push({ n: '', k: 'r' });
+      body = `
+        <div class="hint" style="display:block">${L({ ja:'冷蔵庫・冷凍庫を1台ずつ、名前をつけて登録します。機器にも同じ名前を貼っておきます。', en:'Register each fridge and freezer with a name (e.g. Fridge 1, Freezer 2). Label the unit with the same name.', vi:'Đăng ký từng tủ lạnh, tủ đông kèm tên (VD: Tủ lạnh 1, Tủ đông 2). Dán cùng tên lên thiết bị.' })}</div>
+        <div style="display:flex;gap:6px;margin-bottom:4px;font-size:11px;color:#8a8478"><span style="flex:1.5">${L({ ja:'機器の名前', en:'Unit name', vi:'Tên thiết bị' })}</span><span style="flex:1">${L({ ja:'種類', en:'Type', vi:'Loại' })}</span></div>
+        ${rows.map((r, i) => `<div style="display:flex;gap:6px;margin-bottom:6px;align-items:center"><input type="text" id="od_n${i}" style="flex:1.5;min-width:0;width:auto" value="${esc(r.n || '')}" placeholder="${L({ ja:'例：冷蔵庫1', en:'e.g. Fridge 1', vi:'VD: Tủ lạnh 1' })}"><select id="od_k${i}" style="flex:1;min-width:0;width:auto"><option value="r"${r.k === 'f' ? '' : ' selected'}>${odKindName_('r')}</option><option value="f"${r.k === 'f' ? ' selected' : ''}>${odKindName_('f')}</option></select></div>`).join('')}
+        <button class="btn-primary" id="saveOdMaster">${L({ ja:'機器の登録を保存する', en:'Save units', vi:'Lưu thiết bị' })}</button>
+        <div class="hint">${L({ ja:'※ 保存すると全端末に届きます。空欄の行は保存されません。名前を変えても、前の名前で入れた記録は残ります。', en:'Saved for all devices; blank rows are dropped. Records under an old name are kept.', vi:'Lưu cho mọi thiết bị; dòng trống bị bỏ. Bản ghi theo tên cũ vẫn giữ.' })}</div>`;
+    }
+    return `
+      <div class="card">
+        <h3>${L({ ja:'冷蔵・冷凍庫の温度', en:'Fridge & freezer temperature', vi:'Nhiệt độ tủ lạnh & tủ đông' })} — ${esc(storeShort(store))}</h3>
         ${storeSel}${tabBar}${body}
       </div>`;
   };
@@ -10184,6 +10298,10 @@
       { id:'ck_open_photo', name:{ja:'OPENチェック表の写真',en:'Opening check sheet photo',vi:'Ảnh bảng kiểm mở cửa'}, oblig:'store', freq:'daily', due:'11:00', target:'stores', stores:['牛カツ世桜 長堀橋店', '手巻き寿司世桜 難波店', '日本鰻世桜 長堀橋店'], hqReview:'none', detect:'subrec', linkApp:'openphoto', slot:'asa', autoAdd:true, after:'ichishoku',
         how:{ja:'記入したOPENチェック表を撮って提出してください',en:'Photograph the filled opening check sheet',vi:'Chụp bảng kiểm mở cửa đã điền'} },
       { id:'ck_open',    name:{ja:'オープンチェックリスト',en:'Opening checklist',vi:'Checklist mở cửa'}, oblig:'store',  freq:'daily', due:'11:00', target:'all', hqReview:'none',      detect:'ckdone', ckMode:'open',   linkApp:'checklist' },
+      /* ★冷蔵・冷凍庫の温度（2026-12-09 構築MTG＝全店で統一・毎日の朝の作業・アプリに入れて出力できる形に）。
+         autoAdd＝本部が提出物マスタを保存済みでも足す。機器は店が登録する（登録が無い店は、開くと登録の案内が出る） */
+      { id:'ondo', name:{ja:'冷蔵・冷凍庫の温度',en:'Fridge & freezer temperature',vi:'Nhiệt độ tủ lạnh & tủ đông'}, oblig:'store', freq:'daily', due:'11:00', target:'all', hqReview:'none', detect:'ondo', linkApp:'ondo', slot:'asa', autoAdd:true, after:'ck_open',
+        how:{ja:'キッチンの仕事を始めてすぐ、扉を開ける前に温度を計って入れてください',en:'Right after starting kitchen work, read each temperature before opening the door',vi:'Ngay khi bắt đầu việc bếp, đo nhiệt độ trước khi mở cửa tủ'} },
       /* ★予約状況＝長堀橋トライアル（2026-09-01）。LINEでの共有の形が確認できていないため、
          まず「その日の予約が分かる写真」で受ける。締切・中身は常山さんのFBを聞いてから調整する */
       { id:'yoyaku',     name:{ja:'予約状況の共有',en:'Reservation status',vi:'Tình hình đặt bàn'}, oblig:'store', freq:'daily', due:'23:59', target:'stores', stores:['牛カツ世桜 長堀橋店'], hqReview:'none', detect:'subrec', linkApp:'openphoto',
@@ -10473,7 +10591,7 @@
   /* ★2026-10-20 神田さん「デモと同じ7つ＋日報に揃えて」＝毎日の提出物は全店この8つだけ（案Bの見本）。
      中間報告・日計レポート・現金売上／チップ／納品書の写真・金種別・予約状況・一食目写真・定期衛生（曜日）・在庫表の写真は毎日の一覧に出さない
      （レジの数字は毎朝自動・納品書は日報で入れる・定期衛生は「今週・今月」から）。チェックの中身は店ごとの設定（富士山2店の独自項目など）のまま */
-  const DAILY_KEEP_ = ['openphoto', 'ichishoku', 'ck_open', 'ck_open_photo', 'ck_idle', 'ck_sakura', 'ck_close', 'ck_close_photo', 'zaiko', 'kizuki', 'nippou'];
+  const DAILY_KEEP_ = ['openphoto', 'ichishoku', 'ck_open', 'ck_open_photo', 'ck_idle', 'ck_sakura', 'ck_close', 'ck_close_photo', 'zaiko', 'ondo', 'kizuki', 'nippou'];
   const CK_PHOTO_STORES_ = ['牛カツ世桜 長堀橋店', '手巻き寿司世桜 難波店', '日本鰻世桜 長堀橋店'];   // ★2026-10-20 永井さん＝OPEN・CLOSEは紙のチェック表の写真で出す店（アプリの項目チェックは出さない）。21:22 永井さん「日本鰻長堀橋も同じ形で」
   const dailyKeepOn_ = () => { try { return localStorage.getItem('yosakura_daily_all') !== '1'; } catch (e) { return true; } };   // 検査用＝これまでの全項目で回すときだけ '1'
   function targetsStore_(m, store) {   // 対象の店か（業態・店の指定）だけを見る。区分（不要）と在庫の日は見ない＝設定の一覧で使う
@@ -10522,6 +10640,11 @@
       // 金種別入力（レジクローズ）＝当日の kinshu 記録が1件でもあれば提出済み
       if (m.detect === 'kinshu') return getReports().some(r => r.kind === 'kinshu' && r.store === store && inScope(r.t));
       if (m.detect === 'zaiko')  return getReports().some(r => r.kind === 'zaiko' && r.store === store && inScope(r.t) && !(parseNote(r.note) || {}).wk);   // 器の画面からの提出（wk）は日々の在庫に数えない
+      if (m.detect === 'ondo') {   // 冷蔵・冷凍庫の温度（2026-12-09）＝登録した機器の全部に、その日の値がある（1台だけでは済みにしない・Codex）
+        const got = Object.create(null); let any = false;
+        getReports().forEach(r => { if (r.kind === 'ondo' && r.store === store && inScope(r.t)) { const pv = (parseNote(r.note) || {}).v || {}; Object.keys(pv).forEach(n => { if (pv[n] != null && pv[n] !== '' && isFinite(Number(pv[n]))) { got[n] = true; any = true; } }); } });
+        const um = odMaster(store); return um.length ? um.every(it => got[it.n]) : any;
+      }
       if (m.detect === 'zaikowk') return getReports().some(r => r.kind === 'zaiko' && r.store === store && inScope(r.t) && (parseNote(r.note) || {}).wk);
       if (m.detect === 'checks') { const c = jget(LS.checks, []); return Array.isArray(c) && c.some(r => r.store === store && inScope(r.t)); }
       /* アプリのチェックリスト＝★その日の項目が「全部」終わったときだけ提出済みとする。
@@ -11864,7 +11987,7 @@
       // フィードバックの種類切替（このビュー内のセグメント）
       const fbSeg = e.target.closest('[data-seg="fbcat"] [data-v]');
       if (fbSeg) { document.querySelectorAll('[data-seg="fbcat"] button').forEach(x => x.classList.remove('on')); fbSeg.classList.add('on'); return; }
-      const t = e.target.closest('[data-viewstore],[data-kyou],[data-htab],[data-dtab],[data-refetch],[data-syncrefresh],[data-mtgsel],[data-zktab],[data-zkorder],[data-numack],[data-numall],[data-voicest],[data-svhist],[data-svopen],[data-svaxis],[data-svdel],[data-svdelgo],[data-svdelno],[data-svsharego],[data-svshareopen],[data-svrefresh],[data-tsub],[data-tdid],[data-tmissing],[data-treminder],[data-tdrill],[data-tjudge],[data-thq],[data-timp],[data-topensubmit],[data-apitest],[data-apireset],[data-fbsend],[data-ackdone],[data-kzfaq],[data-ktadd],[data-ackmemo],[data-ackmemosave],[data-ackmemocancel],[data-ackundo],[data-ackfull],[data-hodone],[data-kztab],[data-usetab],[data-nwlike],[data-nwread],[data-nwcmt],[data-nwcmtsend],[data-inboxrefresh],[data-inboxdone],[data-inboxkind],[data-inboxallstores],[data-histdays],[data-ttab],[data-mtxfreq],[data-sktab],[data-nwtab],[data-svtab],[data-skedit],[data-pltab],[data-gdtab],[data-devexit],[data-viewas],[data-numstore]');
+      const t = e.target.closest('[data-viewstore],[data-kyou],[data-htab],[data-dtab],[data-refetch],[data-syncrefresh],[data-mtgsel],[data-zktab],[data-odtab],[data-zkorder],[data-numack],[data-numall],[data-voicest],[data-svhist],[data-svopen],[data-svaxis],[data-svdel],[data-svdelgo],[data-svdelno],[data-svsharego],[data-svshareopen],[data-svrefresh],[data-tsub],[data-tdid],[data-tmissing],[data-treminder],[data-tdrill],[data-tjudge],[data-thq],[data-timp],[data-topensubmit],[data-apitest],[data-apireset],[data-fbsend],[data-ackdone],[data-kzfaq],[data-ktadd],[data-ackmemo],[data-ackmemosave],[data-ackmemocancel],[data-ackundo],[data-ackfull],[data-hodone],[data-kztab],[data-usetab],[data-nwlike],[data-nwread],[data-nwcmt],[data-nwcmtsend],[data-inboxrefresh],[data-inboxdone],[data-inboxkind],[data-inboxallstores],[data-histdays],[data-ttab],[data-mtxfreq],[data-sktab],[data-nwtab],[data-svtab],[data-skedit],[data-pltab],[data-gdtab],[data-devexit],[data-viewas],[data-numstore]');
       if (!t) return;
       // 開発者ビューの戻るバナー（2026-09-01）＝本部の表示へ戻す
       if (t.dataset.numstore) { try { localStorage.setItem('yosakura_num_store', t.dataset.numstore); } catch (e2) {} render(); return; }
@@ -11916,6 +12039,7 @@
         return;
       }
       if (t.dataset.mtgsel !== undefined) { try { localStorage.setItem('yosakura_mtg_sel', t.dataset.mtgsel); } catch (e) {} render(true); return; }
+      if (t.dataset.odtab !== undefined) { try { localStorage.setItem(OD_LS_TAB, t.dataset.odtab); } catch (e) {} render(true); return; }
       if (t.dataset.zktab !== undefined) { try { localStorage.setItem(ZK_LS_TAB, t.dataset.zktab); } catch (e) {} render(true); return; }
       if (t.dataset.zkorder !== undefined) {
         if (!zkMgr()) return;
@@ -14298,6 +14422,73 @@
       lastSync = t; try { localStorage.setItem(ZK_LS_TAB, 'in'); } catch (e) {}
       toast(L({ ja:'品目と基準在庫を保存しました', en:'Items saved', vi:'Đã lưu mặt hàng' })); render(true); postReport(rep);
     };
+    // 冷蔵・冷凍庫の温度（2026-12-09）＝店舗の切替・月の切替・温度の提出・機器の保存・CSV
+    const odSt = document.getElementById('od_store'); if (odSt) odSt.onchange = () => { try { localStorage.setItem(ZK_LS_STORE, odSt.value); } catch (e) {} render(true); };
+    const odYm = document.getElementById('od_ym'); if (odYm) odYm.onchange = () => { _odYm = odYm.value || ''; render(true); };
+    const subOd = document.getElementById('submitOd');
+    if (subOd) subOd.onclick = () => {
+      if (isReadOnly_()) { toast(readOnlyMsg_()); return; }
+      if (inDevView()) { toast(L({ ja:'確認用の表示では提出できません。店長IDか店舗IDでログインし直してください', en:'Preview view cannot submit. Sign in with the store ID.', vi:'Chế độ xem thử không gửi được. Hãy đăng nhập bằng ID cửa hàng.' })); return; }
+      const store = zkStore(); const t = Date.now(); const today = dateKeyFor(store, t); const d0 = odDay_(store, today);
+      const f = _odForm;
+      if (!f || f.store !== store || f.dk !== today) { toast(L({ ja:'日付か店舗が変わりました。もう一度入れてください', en:'The date or store changed. Please enter again.', vi:'Ngày hoặc cửa hàng đã đổi. Hãy nhập lại.' })); render(true); return; }
+      const tm = String((document.getElementById('od_tm') || {}).value || '').trim();
+      const v = {}, k = {}; let n = 0; const bad = [];
+      f.names.forEach((nm, i) => {   // 欄は出したときの並び（od_q0, od_q1 …）＝名前と種類もそのときのもの
+        const el = document.getElementById('od_q' + i); if (!el) return;
+        const mark = (on) => { try { el.classList[on ? 'add' : 'remove']('zk-bad'); } catch (e) {} };
+        const num = zkParseNum(el.value); if (num === null) { mark(false); return; }
+        if (isNaN(num) || !isFinite(num)) { bad.push(nm); mark(true); return; }
+        mark(false);
+        const sg = Number((document.getElementById('od_s' + i) || {}).value) === -1 ? -1 : 1;
+        const x = Math.round((num < 0 ? num : sg * num) * 10) / 10;
+        if (d0.v[nm] === x) {   // きょう入れた値のまま＝送らない。ただし基準より高いまま、時刻を変えて計り直した分は再計測として残す
+          const hs = d0.hist[nm] || []; const lastTm = hs.length ? hs[hs.length - 1].tm : '';
+          if (!(odOver_(f.kinds[i], x) && tm && tm !== lastTm)) return;
+        }
+        v[nm] = x; k[nm] = f.kinds[i]; n++;
+      });
+      if (bad.length) { toast(`${L({ ja:'数字として読めない欄があります', en:'Some values are not numbers', vi:'Có ô không phải số' })}：${bad.slice(0, 3).join('・')}${bad.length > 3 ? '…' : ''}`); return; }
+      if (!n) { toast(d0.n ? L({ ja:'変えた温度がありません', en:'No temperature was changed', vi:'Chưa đổi nhiệt độ nào' }) : L({ ja:'温度を1つ以上入れてください', en:'Enter at least one temperature', vi:'Nhập ít nhất một nhiệt độ' })); return; }
+      const by = String((document.getElementById('od_by') || {}).value || '').trim(); if (by) setUserName(by);
+      const rep = { kind:'ondo', store, item: today, note: JSON.stringify({ v, k, tm, by: by || submitterLabel() }), photos: [], t };
+      try { const reps = getReports(); reps.push(rep); saveReports(reps); } catch (e) {}
+      lastSync = t;
+      const over = Object.keys(v).filter(nm => odOver_(k[nm], v[nm]));
+      if (over.length) { toast(`${L({ ja:'基準より高い', en:'Above the standard', vi:'Cao hơn chuẩn' })}：${over.join('・')}`); render(true); }
+      else { toast(L({ ja:'温度を記録しました', en:'Temperatures saved', vi:'Đã lưu nhiệt độ' })); go('/app/kyou'); }
+      postReport(rep);
+    };
+    const svOd = document.getElementById('saveOdMaster');
+    if (svOd) svOd.onclick = () => {
+      if (isReadOnly_()) { toast(readOnlyMsg_()); return; }
+      if (inDevView()) { toast(L({ ja:'確認用の表示では保存できません。店長IDか店舗IDでログインし直してください', en:'Preview view cannot save. Sign in with the store ID.', vi:'Chế độ xem thử không lưu được. Hãy đăng nhập bằng ID cửa hàng.' })); return; }
+      const store = zkStore(); const items = []; const seen = Object.create(null); let dup = '';
+      for (let i = 0; i < 400; i++) {
+        const nEl = document.getElementById('od_n' + i); if (!nEl) break;
+        const name = String(nEl.value || '').trim(); if (!name) continue;
+        if (seen[name]) { dup = name; continue; } seen[name] = true;
+        items.push({ n: name, k: String((document.getElementById('od_k' + i) || {}).value || '') === 'f' ? 'f' : 'r' });
+      }
+      if (dup) { toast(`${L({ ja:'同じ名前の機器があります', en:'Duplicate unit name', vi:'Trùng tên thiết bị' })}：${dup}`); return; }
+      if (!items.length) { toast(L({ ja:'機器を1つ以上入れてください', en:'Enter at least one unit', vi:'Nhập ít nhất một thiết bị' })); return; }
+      const t = Date.now();
+      const rep = { kind:'ondomaster', store, item: store, note: JSON.stringify({ items, by: getUserName() || submitterLabel() }), photos: [], t };
+      try { const reps = getReports(); reps.push(rep); saveReports(reps); } catch (e) {}
+      lastSync = t; try { localStorage.setItem(OD_LS_TAB, 'in'); } catch (e) {}
+      toast(L({ ja:'機器の登録を保存しました', en:'Units saved', vi:'Đã lưu thiết bị' })); render(true); postReport(rep);
+    };
+    const odCsvBtn = document.getElementById('odCsv');
+    if (odCsvBtn) odCsvBtn.onclick = () => {
+      const store = zkStore(); const yms = odYms_(store); const ym = yms.includes(_odYm) ? _odYm : yms[0];
+      const blob = new Blob([odMonthCsv(store, ym)], { type: 'text/csv;charset=utf-8' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `温度管理表_${storeShort(store)}_${ym}.csv`;
+      document.body.appendChild(a); a.click();
+      setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+      toast(L({ ja:'CSVを保存しました', en:'CSV saved', vi:'Đã lưu CSV' }));
+    };
     const subKc = document.getElementById('submitKc');
     if (subKc) subKc.onclick = () => {
       const store = (document.getElementById('kc_store') || {}).value || visibleStores()[0];
@@ -15340,6 +15531,8 @@
         // ★2026-10-01 追加＝nouhindraft（納品書写真のOCR下書き＝日報の「今日の納品書」）。KEEP判断＝90日で消えてよい
         case 'staffm': case 'chukan': case 'chukandraft': case 'skdraft': case 'nouhindraft': case 'gsnap': case 'handover':
         case 'newslike': case 'newsread': case 'newscmt': case 'kinshu': case 'commcmt': case 'zaiko': case 'zaikomaster': case 'zaikoorder':
+        // ★2026-12-09 追加＝ondo（冷蔵・冷凍庫の温度）・ondomaster（機器の登録）。KEEP判断＝恒久（保健所へ出す記録＝Code.gs の PURGE_KEEP_KINDS に足す）
+        case 'ondo': case 'ondomaster':
         // ★2026-11-07 追加＝rvissue（本部の口コミ・盛付チェック表の写し）。KEEP判断＝恒久（Code.gs に追加済み）。本部だけに返る（認証.gs）
         //   ＝初回配信（v481）でここに無く、本番で「まだ記録がありません」のまま＝取りこぼしの4回目。3点セット（distribute＋KEEP＋テスト）
         case 'rvissue':
