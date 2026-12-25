@@ -1397,7 +1397,7 @@
     "st_un_naga": 'data:image/webp;base64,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'
   };
   /* </embed-photos> */
-  const APP_BUILD = 'yosakura-hq-v604';
+  const APP_BUILD = 'yosakura-hq-v605';
   let LATEST_BUILD = '';
   const BUILD_TAG = APP_BUILD;
   const $app = document.getElementById('app');
@@ -9485,7 +9485,7 @@
       if (sTab === 'tana') return `
         ${NOTE({ ja:'◆ 月末の棚卸はここから入力できます（月次の売上・仕入の入力は店長・オーナー様・本部が行います）', en:'◆ Enter the month-end stocktake here (monthly numbers are entered by manager/owner/HQ)', vi:'◆ Nhập kiểm kê cuối tháng tại đây (số liệu tháng do quản lý/chủ/HQ nhập)' })}
         ${sSeg}
-        ${tanaCard(store, nowYm)}${tablewareCard_(store)}`;
+        ${tanaCard(store, tnBaseYm_(store))}${tablewareCard_(store)}`;
       const m0 = rows[0];
       const c0 = m0 ? plCalc(m0) : null;
       return `
@@ -9507,7 +9507,7 @@
     return `
       ${NOTE({ ja:'◆ 月次の売上・仕入・在庫を入力→原価率を自動計算。前月末在庫は今月の月初在庫へ自動で引き継ぎます', en:'◆ Enter monthly sales/purchases/stock → cost ratio auto-calculated', vi:'◆ Nhập doanh thu/nhập hàng/tồn kho → tự tính giá vốn' })}
       ${plTabSeg}
-      ${plTab === 'tana' ? tanaCard(store, nowYm) + tablewareCard_(store) : ''}
+      ${plTab === 'tana' ? tanaCard(store, tnBaseYm_(store)) + tablewareCard_(store) : ''}
       ${plTab !== 'input' ? '' : `<div class="card" id="plForm"
         <h3>${L({ ja:'月次数値の入力', en:'Monthly numbers', vi:'Số liệu tháng' })} — ${esc(storeShort(store))}</h3>
         <div class="sk-grid">
@@ -9550,6 +9550,42 @@
   const TN_FOOD_N = 12, TN_DRINK_N = 6;  // 食材12行＋飲料6行（空きスロット式・貼り付け取り込みで自動的に増える）
   /* 「まとめて貼り付け」の下書き（店舗×月ごと・保存で消す）＝ゼロから手打ちしないための入口 */
   const tnDraftKey = (store, ym) => `${store}||${ym}`;
+  /* ★2026-12-25 棚卸の対象月＝営業日（朝5時切替・店の現地時間）で数える。毎月1〜5日は先月・6日からは今月（月末に数えて、月初に入力する店があるため）。
+     以前は new Date().toISOString().slice(0,7)（UTC）＝日本時間の1日9時に翌月へ変わっていた。画面の初期表示と「きょうやること」の当日の済み判定（detect:'tana'）は必ずここを通す */
+  const tnYmOfDk_ = (dk) => { const s = String(dk || ''); const ym = s.slice(0, 7); const day = Number(s.slice(8, 10)); return (day >= 1 && day <= 5) ? prevYm(ym) : ym; };
+  /* ★Codex：画面の初期表示と当日の済み判定は、同じ境界＝営業日（dateKeyFor：朝5時切替・海外店は現地時間）で数える。暦の0時で切ると、6日の未明だけ画面と判定がずれる */
+  const tnBaseYm_ = (store) => tnYmOfDk_(dateKeyFor(store, Date.now()));
+  /* 選び直した月の覚え（yosakura_tn_ym）の期限に使う＝日本時間の暦の月。既定の月（1〜5日は先月）とは分ける＝翌月まで覚えを持ち越さない */
+  const tnCalYm_ = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 7);
+  const tnValidYm_ = (ym) => /^\d{4}-(0[1-9]|1[0-2])$/.test(String(ym || ''));
+  /* ★Codex：保存分の明細のうち、品目として読める行だけ（オブジェクト・t が f/d・名前あり）。null や {} が混じった保存分で画面が落ちない。
+     引き継ぎの候補・前の月の表示・保存前の確認の先月比に使う。当月の保存分の読み込みには使わない（行を黙って落として保存し直す形にしない） */
+  const tnValidDetail_ = (rec) => (rec && Array.isArray(rec.closeDetail)) ? rec.closeDetail.filter(d => d && typeof d === 'object' && (d.t === 'f' || d.t === 'd') && String(d.n || '').trim() !== '') : [];
+  const tnCarryRow_ = (d) => ({ n: d.n, un: d.un, t: d.t, u: d.u, r: d.r, q: null });   // 引き継ぐのは名前・単位・食材/飲料の別・単価・税率。数量は空
+  /* ★2026-12-25 前月の保存分が無い店＝その店のいちばん新しい月の保存分（対象月より前を優先）から品目を引き継ぐ。
+     本店は10月の棚卸が無く、11月が白紙から始まって食材30品目が飲料の欄に入った */
+  const tnLatestRec_ = (store, ym) => {
+    const c = getMonthly().filter(r => r.store === store && r.ym !== ym && tnValidYm_(r.ym) && tnValidDetail_(r).length);
+    const pick = (a) => a.sort((x, y) => String(y.ym).localeCompare(String(x.ym)))[0] || null;
+    return pick(c.filter(r => String(r.ym) < ym)) || pick(c);
+  };
+  /* ★2026-12-25 保存前の確認に出す中身（品目数・合計・先月との比べ）。注意＝飲料／食材が0品目・数量が1つも無い・合計が先月の半分以下か2倍以上（先月の保存分があるときだけ） */
+  const tnSaveCheck_ = (store, ym, detail) => {
+    const cnt = (t) => detail.filter(d => d.t === t).length, cntQ = (t) => detail.filter(d => d.t === t && Number(d.q) > 0).length;
+    const total = detail.reduce((a, d) => a + (Number(d.a) || 0), 0);
+    const pr = getMonthly().find(r => r.store === store && r.ym === prevYm(ym));
+    const prevTotal = tnValidDetail_(pr).length ? (Number(pr.close) || 0) : null;
+    const o = { fN: cnt('f'), dN: cnt('d'), fQ: cntQ('f'), dQ: cntQ('d'), total, prevTotal, warns: [] };
+    if (!o.fN) o.warns.push(L({ ja:'食材が0品目です。食材を飲料の欄に入れていませんか。', en:'No food items. Are food items in the drinks section?', vi:'Thực phẩm 0 mặt hàng. Có nhập nhầm vào ô đồ uống không?' }));
+    else if (!o.fQ) o.warns.push(L({ ja:'食材の数量が1つも入っていません。', en:'No food quantities entered.', vi:'Chưa nhập số lượng thực phẩm.' }));
+    if (!o.dN) o.warns.push(L({ ja:'飲料が0品目です。飲料も数えましたか。', en:'No drink items. Did you count drinks?', vi:'Đồ uống 0 mặt hàng. Đã đếm đồ uống chưa?' }));
+    else if (!o.dQ) o.warns.push(L({ ja:'飲料の数量が1つも入っていません。', en:'No drink quantities entered.', vi:'Chưa nhập số lượng đồ uống.' }));
+    if (prevTotal != null && prevTotal > 0) {
+      if (total <= prevTotal / 2) o.warns.push(L({ ja:'合計が先月の半分以下です。数え忘れがないか見てください。', en:'Total is half of last month or less.', vi:'Tổng chỉ bằng một nửa tháng trước hoặc ít hơn.' }));
+      else if (total >= prevTotal * 2) o.warns.push(L({ ja:'合計が先月の2倍以上です。単価と数量を見てください。', en:'Total is double last month or more.', vi:'Tổng gấp đôi tháng trước hoặc hơn.' }));
+    }
+    return o;
+  };
   /* ★画面305（2026-09-29）＝長堀橋の棚卸の品目と単価を最初から入れておく（9/30 22:30〜 実地棚卸・神田さん「まだアプリに単価反映されてません」）。
      出どころ＝総括表Ver.2.6_牛カツ世桜_長堀橋店（202609）「棚卸表」タブの仕入価格（9/29 読取・税抜）を税込に直したもの。
      使うのは「その店・その月に下書きも保存分も無く、前月の品目も無い」ときだけ＝一度保存すれば以後は保存分が正。
@@ -9661,10 +9697,13 @@
     const rec = getMonthly().find(r => r.store === store && r.ym === ym);
     const prev = getMonthly().find(r => r.store === store && r.ym === prevYm(ym));
     const draft = getTnDrafts()[tnDraftKey(store, ym)];
-    /* 貼り付けの下書き ＞ 当月の保存分 ＞ 前月の品目（名前・単価だけ引き継ぎ・数量は空） */
+    const prevDet = tnValidDetail_(prev);
+    const late = prevDet.length ? null : tnLatestRec_(store, ym);
+    /* 貼り付けの下書き ＞ 当月の保存分 ＞ 前月の品目（名前・単価だけ引き継ぎ・数量は空）＞ いちばん新しい月の品目 ＞ 既定 */
     const detail = (Array.isArray(draft) && draft.length) ? draft
       : (rec && Array.isArray(rec.closeDetail) && rec.closeDetail.length) ? rec.closeDetail
-      : (prev && Array.isArray(prev.closeDetail) && prev.closeDetail.length) ? prev.closeDetail.map(d => ({ n: d.n, t: d.t, u: d.u, r: d.r, q: null }))
+      : prevDet.length ? prevDet.map(tnCarryRow_)
+      : late ? tnValidDetail_(late).map(tnCarryRow_)   // ★2026-12-25 前月が無い＝いちばん新しい月の品目（数量は空）
       : tnDefaultDetail(store);   // 画面305＝何も無い店・月だけ既定の品目（長堀橋）
     const n = type === 'f' ? TN_FOOD_N : TN_DRINK_N;
     /* ★画面306（2026-09-29 19:20 神田さん実機「まだアプリ上に出てきてません」）＝9/25に品目だけ登録して保存した店（長堀橋）には
@@ -9675,7 +9714,7 @@
     const keyOf = (n) => { const k = String(n || '').replace(/[（(][^]*$/, '').replace(/ |　/g, ''); return TN_NAME_ALIAS[k] || k; };
     const dmap = {}; dflt.forEach(d => { if (d.u != null) dmap[keyOf(d.n)] = d; });
     const seen = {};
-    const src = detail.filter(d => d.t === type);
+    const src = detail.filter(d => d && d.t === type);   // null の行で落ちない（Codex）
     /* 「まだ単価を1つも入れていない」店・月だけ、総括表にあって登録に無い品目を足す（単価を入れて運用中の一覧には足さない） */
     const unset = src.every(d => d.u == null || d.u === '' || Number(d.u) === 0);
     const rows = src.map(d => {
@@ -9709,17 +9748,17 @@
       ${tw.g.map(g => `<div class="idlabel" style="margin-top:8px">${esc(g.t)}</div>${g.r.map(r => `<div style="display:flex;gap:8px;padding:6px 2px;border-bottom:1px solid var(--line,#e5dfd2);font-size:14px"><span style="flex:1">${esc(r[0])}</span><b style="white-space:nowrap">${esc(r[1])}</b><span style="flex:1;color:${/欠け|未確認/.test(r[2]) ? '#b3261e' : 'var(--gray,#6b6b6b)'};font-size:13px">${esc(r[2])}</span></div>`).join('')}`).join('')}</div>`;
   }
   function tanaCard(store, curYm) {
-    /* 対象月＝選び直した月を保持（renderで巻き戻さない）。既定は今月 */
+    /* 対象月＝選び直した月を保持（renderで巻き戻さない）。既定（curYm）＝tnBaseYm_(store)：営業日で1〜5日は先月・6日からは今月（2026-12-25） */
     /* ★2026-12-23 長田さん「提出したあとに見ると、金額も入力した数も見られなかった」＝月が変わると今月（数量は空）が開くため。
        ①選び直した月は、その月の間だけ覚える（'2026-11@2026-12' の形。翌月まで残ると、前の月を上書きしてしまう）②今月を開いているとき、先月の保存分を1行で見せ、押すと先月の数が開く */
     const savedRaw = String(localStorage.getItem('yosakura_tn_ym') || ''); const sp = savedRaw.split('@');
-    const nowYm = (sp.length === 2 && sp[1] === curYm && /^\d{4}-\d{2}$/.test(sp[0])) ? sp[0] : curYm;
+    const nowYm = (sp.length === 2 && sp[1] === tnCalYm_() && tnValidYm_(sp[0])) ? sp[0] : curYm;   // 覚えの期限＝暦の月（既定の月 curYm とは別）
     const tnPrevYm_ = prevYm(curYm); const tnPrevRec_ = getMonthly().find(r => r.store === store && r.ym === tnPrevYm_);
-    const tnPrevDet_ = tnPrevRec_ && Array.isArray(tnPrevRec_.closeDetail) ? tnPrevRec_.closeDetail : [];
+    const tnPrevDet_ = tnValidDetail_(tnPrevRec_);
     const tnMonLb_ = (m) => `${Number(String(m).slice(5, 7))}${L({ ja:'月', en:'', vi:'' })}`;
     const tnPrevBox_ = nowYm !== curYm
-      ? `<div class="hint" style="display:block;margin:6px 0;padding:10px 12px;border:1px solid var(--line,#e5dfd2);border-radius:10px;background:#fff8e6"><b>${L({ ja:`いま開いているのは ${tnMonLb_(nowYm)}分です`, en:`Showing ${nowYm}`, vi:`Đang xem ${nowYm}` })}</b>　<button type="button" class="mini" data-tnym="${esc(curYm)}">${L({ ja:`今月（${tnMonLb_(curYm)}）に戻る`, en:'Back to this month', vi:'Về tháng này' })}</button></div>`
-      : (tnPrevDet_.length ? `<div class="hint" style="display:block;margin:6px 0;padding:10px 12px;border:1px solid var(--line,#e5dfd2);border-radius:10px">${L({ ja:`先月（${tnMonLb_(tnPrevYm_)}）の棚卸しは保存済みです`, en:'Last month is saved', vi:'Tháng trước đã lưu' })}：<b>${tnPrevDet_.filter(d => Number(d.q) > 0).length}／${tnPrevDet_.length}${L({ ja:'品目に数量', en:' items with qty', vi:' mặt hàng có SL' })}・${yen(Number(tnPrevRec_.close) || 0)}</b>　<button type="button" class="mini" data-tnym="${esc(tnPrevYm_)}">${L({ ja:`${tnMonLb_(tnPrevYm_)}の数を見る`, en:'View', vi:'Xem' })}</button></div>` : '');
+      ? `<div class="hint" style="display:block;margin:6px 0;padding:10px 12px;border:1px solid var(--line,#e5dfd2);border-radius:10px;background:#fff8e6"><b>${L({ ja:`いま開いているのは ${tnMonLb_(nowYm)}分です`, en:`Showing ${nowYm}`, vi:`Đang xem ${nowYm}` })}</b>　<button type="button" class="mini" data-tnym="${esc(curYm)}">${L({ ja:`${tnMonLb_(curYm)}分に戻る`, en:`Back to ${curYm}`, vi:`Về ${curYm}` })}</button></div>`
+      : (tnPrevDet_.length ? `<div class="hint" style="display:block;margin:6px 0;padding:10px 12px;border:1px solid var(--line,#e5dfd2);border-radius:10px">${L({ ja:`${tnMonLb_(tnPrevYm_)}分の棚卸しは保存済みです`, en:`${tnPrevYm_} is saved`, vi:`${tnPrevYm_} đã lưu` })}：<b>${tnPrevDet_.filter(d => Number(d.q) > 0).length}／${tnPrevDet_.length}${L({ ja:'品目に数量', en:' items with qty', vi:' mặt hàng có SL' })}・${yen(Number(tnPrevRec_.close) || 0)}</b>　<button type="button" class="mini" data-tnym="${esc(tnPrevYm_)}">${L({ ja:`${tnMonLb_(tnPrevYm_)}の数を見る`, en:'View', vi:'Xem' })}</button></div>` : '');
     const rec = getMonthly().find(r => r.store === store && r.ym === nowYm) || {};
     const block = (type, label, rows) => `
       <div class="idlabel" style="margin-top:${type === 'f' ? '4' : '14'}px">${L(label)}</div>
@@ -9763,6 +9802,8 @@
     return `
       <div class="card" id="tnForm" data-cur="${esc(curYm)}">
         <h3>${L({ ja:'棚卸（月末・口に入れる物すべて）', en:'Stocktake (month-end: everything edible)', vi:'Kiểm kê (cuối tháng: mọi thứ ăn uống được)' })} — ${esc(storeShort(store))}</h3>
+        ${/* ★2026-12-25 どの月の棚卸かを大きく出す（月を取り違えて保存しない） */''}
+        <div id="tnMonthHead" style="font-size:24px;font-weight:800;line-height:1.3;margin:6px 0 8px;color:var(--sumi,#222)">${L({ ja:`${Number(nowYm.slice(5, 7))}月分の棚卸です`, en:`Stocktake for ${nowYm}`, vi:`Kiểm kê tháng ${nowYm}` })}<span style="font-size:13px;font-weight:400;color:#6a6458">　${esc(nowYm.slice(0, 4))}${L({ ja:'年', en:'', vi:'' })}</span></div>
         ${tnGuideRow}
         ${/* ★2026-10-31施行の新ルール（10/9 構築MTG決定・月末棚卸マニュアル Ver0.8）＝未開封だけ数える・開封済みは0。
              仕込み前の和牛（kg）・鰻（尾）だけは開封済みも数える。旧「0.25/0.5/0.75/1で概算」（8/18決定）は廃止。
@@ -9781,6 +9822,7 @@
           <div class="stat"><div class="n" id="tn_total">¥0</div><div class="k">${L({ ja:'月末在庫（合計）', en:'Closing stock', vi:'Tồn cuối kỳ' })}</div></div>
         </div>
         <button class="btn-primary" id="tnSave">${L({ ja:'棚卸を保存する', en:'Save stocktake', vi:'Lưu kiểm kê' })}</button>
+        <div id="tnConfirm" style="display:none;margin:10px 0;padding:14px;border:2px solid var(--sumi,#222);border-radius:12px;background:#fff"></div>
         <div class="hint">${L({ ja:'※ 単価は納品書の税込のまま入れてください。金額＝単価×数量を税抜に直したもの（消費税を切り捨ててから引く。自動計算のため誤差が出ることがあります）。税率のボタンで 8%／10% を切り替えられます（お酒＝10%・お茶など＝8%）。単価が分からないものは単価を空にして、数量の欄はそのまま・金額が出ません＝本部へご相談ください。品目と単価は翌月に引き継がれ、毎月は数量を入れるだけになります。保存すると「月次数値」タブの月末在庫と原価率、翌月の月初在庫へ自動で反映されます。', en:'Amount = unit price × qty. Items and prices carry over to next month, so you only enter quantities monthly. Saving updates closing stock, cost ratio and next month’s opening stock.', vi:'Thành tiền = đơn giá × SL. Mặt hàng và giá chuyển sang tháng sau.' })}</div>
         ${rec.close != null && rec.close !== '' && !(Array.isArray(rec.closeDetail) && rec.closeDetail.length) ? `<p class="hint" style="display:block">${L({ ja:'※ この月の月末在庫は手入力済みです（内訳なし）。ここで保存すると品目からの合計で上書きされます。', en:'Closing stock was entered manually this month; saving here overwrites it with the itemised total.', vi:'Tồn cuối kỳ đã nhập tay; lưu ở đây sẽ ghi đè.' })}</p>` : ''}
       </div>`;
@@ -11008,7 +11050,7 @@
   }
   const quarterKeyOf = (dstr) => `${dstr.slice(0, 4)}Q${Math.floor((Number(dstr.slice(5, 7)) - 1) / 3) + 1}`;
   // 実データから「提出済みか」を判定（同期済みの実績を突き合わせ）
-  function detectSubmitted(store, m, dk, shift) {
+  function detectSubmitted(store, m, dk, shift, opt) {
     /* ★2026-11-10 2部制＝shift が 'am'／'pm' のときは境の前／後の記録だけで判定（昼の部に出した写真で夜の部を済みにしない） */
     const inShift_ = (t) => { if (!shift) return true; const c = shiftCutTs_(store, dk); if (!(c > 0)) return true; return shift === 'pm' ? Number(t) >= c : Number(t) < c; };
     const sameDay = (t) => dateKeyFor(store, t) === dk && inShift_(t);
@@ -11047,7 +11089,7 @@
       if (m.detect === 'video')  return getReports().some(r => r.kind === 'video' && r.store === store && inScope(r.t));
       // ★対象日の月で判定する（以前は常に「今月」だったため、先月ぶんの確認ができなかった）
       if (m.detect === 'monthly') return getMonthly().some(r => r.store === store && r.ym === dk.slice(0, 7));
-      if (m.detect === 'tana')    return getMonthly().some(r => r.store === store && r.ym === dk.slice(0, 7) && Array.isArray(r.closeDetail) && r.closeDetail.length > 0);   // ★2026-10-28 月末棚卸＝その月の棚卸（品目の内訳）が保存されていれば済み
+      if (m.detect === 'tana')    return getMonthly().some(r => r.store === store && r.ym === ((opt && opt.today && dk === dateKeyFor(store, Date.now())) ? tnYmOfDk_(dk) : dk.slice(0, 7)) && tnValidDetail_(r).length > 0);   /* today＝きょうの営業日を見ている呼び出しだけ（一覧・本部の当日の提出状況・内訳・催促）。dk がきょうでなければ効かない。月次の集計・過去の日は対象の月をそのまま。済み＝品目として読める行がある（Codex） */   // ★2026-10-28 月末棚卸＝その月の棚卸（品目の内訳）が保存されていれば済み
       if (m.detect === 'subrec' || m.detect === 'didit') return subRows(SUB_KINDS.open).some(r => r.store === store && String(r.item || '').split('|')[0] === m.id && inScope(r.t));
     } catch (e) {}
     return false;
@@ -11064,7 +11106,7 @@
       const dk = prev ? yday : today;
       const holiday = isHoliday(store, dk);
       const manual = m.detect === 'none'; // 自動判定できない（手動運用）
-      const submitted = manual ? null : (holiday ? true : detectSubmitted(store, m, dk, shift));
+      const submitted = manual ? null : (holiday ? true : detectSubmitted(store, m, dk, shift, { today: true }));   // ★当日の一覧だけ、月末棚卸は1〜5日に先月分を見る（月次の集計・過去の日は対象の月をそのまま＝Codex）
       const st = getStatus(store, m.id, dk);
       const overdue = !manual && !submitted && !holiday && nowHMFor(store) > (m.due || '23:59') && m.freq === 'daily' && !(shift === 'pm' && String(m.due || '') <= '12:00');   // 夜の部の開店前項目は朝の締切（11:00）で超過にしない（締めの23:59はそのまま）
       return { m, dk, submitted, manual, holiday, overdue, status: st, prev, shift: shift || '' };
@@ -11599,7 +11641,7 @@
       const items = masters.filter(m => appliesToStore(m, store)).map(m0 => {
         const eo = obligFor(m0, store); const m = eo === m0.oblig ? m0 : Object.assign({}, m0, { oblig: eo });   // ★2026-11-13 その店の区分で数える
         const manual = m.detect === 'none';
-        const submitted = manual ? null : (holiday ? true : detectSubmitted(store, m, dk));
+        const submitted = manual ? null : (holiday ? true : detectSubmitted(store, m, dk, undefined, { today: true }));   // 当日＝店の一覧と同じ見方（月末棚卸は1〜5日に先月分）
         // ★未提出に数えるのは必須だけ（2026-09-02 構築MTG＝任意は分母に入れない）。任意はチップの表示のみ
         if (!manual && !submitted && !holiday && m.oblig === 'required') totalMissing++;
         return { m, submitted, manual, holiday, status: getStatus(store, m.id, dk), dk };
@@ -11683,7 +11725,7 @@
     const dk = dateKeyFor(store, Date.now());
     const masters = getMasters(store).filter(m => appliesToStore(m, store) && m.oblig !== 'off');
     const rows = masters.map(m => {
-      const submitted = detectSubmitted(store, m, dk);
+      const submitted = detectSubmitted(store, m, dk, undefined, { today: true });   // 当日＝店の一覧と同じ見方
       const st = getStatus(store, m.id, dk);
       const jbtns = ['in','check','out'].map(v => `<button class="mini ${st.judge===v?'on':''}" data-tjudge="${esc(store)}|${m.id}|${v}">${L(JUDGE_LABEL[v])}</button>`).join(' ');
       return `<div class="rep" style="align-items:flex-start"><span class="kind ${submitted?'b':'a'}">${submitted?'✓':'✗'}</span><div class="body">
@@ -12844,7 +12886,7 @@
       if (t.dataset.treminder) {
         const store = t.dataset.treminder; const dk = dateKeyFor(store, Date.now());
         // ★催促するのは必須だけ（2026-09-02 構築MTG＝任意を催促に混ぜない）。任意は参考として分けて添える
-        const missAll = getMasters(store).filter(m => appliesToStore(m, store) && m.oblig !== 'off' && m.detect !== 'none' && !detectSubmitted(store, m, dk));
+        const missAll = getMasters(store).filter(m => appliesToStore(m, store) && m.oblig !== 'off' && m.detect !== 'none' && !detectSubmitted(store, m, dk, undefined, { today: true }));   /* 当日＝店の一覧と同じ見方（1〜5日に先月分の棚卸が済みなら催促しない） */
         const miss = missAll.filter(m => m.oblig === 'required').map(m => '・' + L(m.name));
         const missOpt = missAll.filter(m => m.oblig !== 'required').map(m => '・' + L(m.name));
         const text = `${storeShort(store)} ${L({ja:'様',en:'',vi:''})}\n${L({ja:'本日分の未提出があります。ご確認をお願いします。',en:'You have missing submissions today. Please check.',vi:'Hôm nay còn mục chưa nộp. Vui lòng kiểm tra.'})}\n${miss.join('\n')}${missOpt.length ? `\n${L({ja:'（任意・店舗運用の未提出）',en:'(Optional, store-run)',vi:'(Tùy chọn)'})}\n${missOpt.join('\n')}` : ''}`;
@@ -14399,7 +14441,10 @@
       const tnIds = [];
       for (let i = 0; i < fN; i++) tnIds.push('f' + i);
       for (let i = 0; i < dN; i++) tnIds.push('d' + i);
-      const tnNum = (id) => { const v = Number((byId(id) && byId(id).value || '').toString().replace(/[^0-9.]/g, '')); return isNaN(v) ? 0 : v; };
+      /* ★Codex：全角の数字・小数点は半角に直して読む（日報のロス金額 skLossAmt_ と同じ直し方）。数字として読めない入力（「.」だけ など）は 0＝入力なし */
+      const tnNumStr_ = (id) => String(byId(id) && byId(id).value || '').replace(/[０-９．]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xFEE0)).replace(/[^0-9.]/g, '');
+      const tnNum = (id) => { const v = Number(tnNumStr_(id)); return isNaN(v) ? 0 : v; };
+      const tnHasNum_ = (id) => { const z = tnNumStr_(id); return /[0-9]/.test(z) && !isNaN(Number(z)); };   // 0／０ は「入れた」・空や「.」だけは「入れていない」
       const tnRow = (k) => {
         const nameRaw = (byId('tn_' + k + '_n') && byId('tn_' + k + '_n').value || '').trim();
         const un = (byId('tn_' + k + '_un') && byId('tn_' + k + '_un').value || '').trim();
@@ -14441,7 +14486,7 @@
         render(true);
       });
       /* 対象月を変えたら、その月の保存分（無ければ前月の品目）を出し直す */
-      const tnCurYm_ = new Date().toISOString().slice(0, 7);   // 画面（APP_VIEWS.pl の nowYm）と同じ取り方にそろえる。押した時点の今月
+      const tnCurYm_ = tnCalYm_();   // 選び直した月の覚えに添える印＝暦の月（tanaCard の読み方と同じ）。月が変わったら覚えは使わない
       if (byId('tn_ym')) byId('tn_ym').onchange = () => { localStorage.setItem('yosakura_tn_ym', byId('tn_ym').value + '@' + tnCurYm_); render(); };
       document.querySelectorAll('[data-tnym]').forEach(b => { b.onclick = () => { const dirty = Array.from(document.querySelectorAll('#tnForm input[id^="tn_"]')).some(i => i.id !== 'tn_ym' && i.type !== 'hidden' && i.value !== (i.getAttribute('value') || ''));   /* 入力の途中で月を切り替えると消える＝先に確かめる（Codex） */ if (dirty && !confirm(L({ ja:'入力の途中の数が消えます。月を切り替えますか？（先に「棚卸を保存する」を押すと残ります）', en:'Unsaved entries will be lost. Switch month?', vi:'Số đang nhập sẽ mất. Đổi tháng?' }))) return; localStorage.setItem('yosakura_tn_ym', b.dataset.tnym + '@' + tnCurYm_); render(); }; });   // ★2026-12-23 先月の数を見る／今月に戻る
       /* 品目のまとめて貼り付け＝最初の1回の手打ちを無くす（2026-09-01 神田さんの方針「いかに手間なく使ってもらえるか」）。
@@ -14468,20 +14513,47 @@
         toast(`${items.length}${L({ ja:'品目を取り込みました。数量を入れて保存してください。', en:' items imported. Enter quantities and save.', vi:' mặt hàng đã nhập.' })}`);
         render();
       };
-      if (byId('tnSave')) byId('tnSave').onclick = () => {
+      const tnGather_ = () => {
         const store = visibleStores()[0];
         const ym = (byId('tn_ym') && byId('tn_ym').value) || '';
-        if (!/^\d{4}-\d{2}$/.test(ym)) { toast(L({ ja:'対象月を選んでください', en:'Pick a month', vi:'Chọn tháng' })); return; }
-        const detail = [];
+        if (!tnValidYm_(ym)) { toast(L({ ja:'対象月を選んでください', en:'Pick a month', vi:'Chọn tháng' })); return; }
+        const detail = []; let anyQ = false;
         tnIds.forEach(k => {
           const r = tnRow(k);
           if (!r.name) return;
+          if (tnHasNum_('tn_' + k + '_q')) anyQ = true;   // 0 と打った行も「入れた」に数える。数字として読めない入力は数えない
           /* 数量は小数2桁まで（2026-10-10 マニュアルVer0.8＝和牛は kg で入れる。1.3kg が 1.25 に丸まらないように。
              旧＝0.25刻みへ寄せる（8/18決定の概算カウント）は 10/31 の新ルールで廃止） */
           const q = Math.round(r.q * 100) / 100;
           detail.push({ n: r.name, un: r.un, t: k[0], u: r.u, q, r: r.r, a: taxNet(Math.round(r.u * q), r.r) });   // 画面304＝u は税込単価・a は税抜金額
         });
         if (!detail.length) { toast(L({ ja:'品目を1つ以上入力してください', en:'Enter at least one item', vi:'Nhập ít nhất 1 mặt hàng' })); return; }
+        return { store, ym, detail, anyQ };
+      };
+      /* ★2026-12-25 保存前の確認を1回（画面の中の枠・confirm() は使わない）。「保存する」で初めて保存・送信する。入力を触ったら枠は閉じる */
+      const tnConfirmHide_ = () => { const b = byId('tnConfirm'); if (b && b.style.display !== 'none') { b.style.display = 'none'; b.innerHTML = ''; } const sv = byId('tnSave'); if (sv) sv.style.display = ''; };
+      tnIds.forEach(k => ['n', 'un', 'u', 'q'].forEach(s => { const el = byId('tn_' + k + '_' + s); if (el) { const prevIn = el.oninput; el.oninput = () => { if (prevIn) prevIn(); tnConfirmHide_(); }; } }));
+      tnIds.forEach(k => { const b = byId('tn_' + k + '_r'); if (b) { const prevCl = b.onclick; b.onclick = () => { if (prevCl) prevCl(); tnConfirmHide_(); }; } });
+      if (byId('tnSave')) byId('tnSave').onclick = () => {
+        const g = tnGather_(); if (!g) return;
+        const c = tnSaveCheck_(g.store, g.ym, g.detail);
+        const box = byId('tnConfirm'); if (!box) return;   // 確認の枠が無いときは保存しない（確認なしで送らない）
+        /* ★Codex：数量が1つも入っていない＝保存させない（引き継いだ品目のまま押すと、月末在庫が0円で上書きされる）。0 と打った行があれば保存できる */
+        const noQ = !g.anyQ;
+        const mon = Number(g.ym.slice(5, 7));
+        box.innerHTML = `<div style="font-size:18px;font-weight:800;line-height:1.4">${esc(storeShort(g.store))}・${L({ ja:`${mon}月分`, en:g.ym, vi:g.ym })}</div>
+          <div style="font-size:15px;margin-top:6px">${L({ ja:'食材', en:'Food', vi:'Thực phẩm' })} <b>${c.fN}</b>${L({ ja:'品目', en:' items', vi:' mặt hàng' })}・${L({ ja:'飲料', en:'Drinks', vi:'Đồ uống' })} <b>${c.dN}</b>${L({ ja:'品目', en:' items', vi:' mặt hàng' })}</div>
+          <div style="font-size:15px;margin-top:2px">${L({ ja:'合計', en:'Total', vi:'Tổng' })} <b>${yen(c.total)}</b>${c.prevTotal != null ? `（${L({ ja:'先月は', en:'last month', vi:'tháng trước' })} ${yen(c.prevTotal)}）` : ''}</div>
+          ${(noQ ? [L({ ja:'数量が1つも入っていません。数えた数を入れてください（無い物は 0）。', en:'No quantities entered. Enter counts (0 if none).', vi:'Chưa nhập số lượng nào. Hãy nhập (không có thì 0).' })] : c.warns).map(w => `<div class="tn-warn" style="color:#b3261e;font-weight:700;font-size:15px;margin-top:6px">⚠ ${esc(w)}</div>`).join('')}
+          <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">${noQ ? '' : `<button type="button" class="btn-primary" id="tnConfirmOk" style="flex:1 1 140px">${L({ ja:'保存する', en:'Save', vi:'Lưu' })}</button>`}<button type="button" class="mini" id="tnConfirmBack" style="flex:1 1 140px;padding:12px 8px;font-size:15px">${L({ ja:'戻って直す', en:'Go back', vi:'Quay lại sửa' })}</button></div>`;
+        box.style.display = 'block'; byId('tnSave').style.display = 'none';
+        let tnBusy = false;
+        if (byId('tnConfirmOk')) byId('tnConfirmOk').onclick = noQ ? null : () => { if (tnBusy) return; tnBusy = true; const ob = byId('tnConfirmOk'); if (ob) ob.disabled = true;   /* 二重押しを止める */ const g2 = tnGather_(); if (g2 && g2.anyQ) tnDoSave_(g2); else { tnBusy = false; tnConfirmHide_(); } };   // 入力を触ると枠は閉じる＝確認した内容と同じものを保存する
+        if (byId('tnConfirmBack')) byId('tnConfirmBack').onclick = tnConfirmHide_;
+        try { if (box.scrollIntoView) box.scrollIntoView({ block: 'center' }); } catch (e) {}
+      };
+      const tnDoSave_ = (g) => {
+        const store = g.store, ym = g.ym, detail = g.detail;
         const total = detail.reduce((s, d) => s + d.a, 0);
         const ex = getMonthly().find(r => r.store === store && r.ym === ym) || {};
         const rec = plFill(store, ym, Object.assign({}, ex, { store, ym, close: total, closeDetail: detail, by: submitterLabel(), t: Date.now() }));
